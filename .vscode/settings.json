@@ -1,0 +1,54 @@
+{
+  "files.watcherExclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "search.exclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "files.readonlyInclude": {
+    "**/routeTree.gen.ts": true
+  },
+  "cSpell.words": ["FIREFIRECRAWL", "openrouter"],
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+  "vscode-neovim.compositeKeys": {
+    "jj": {
+      "command": "vscode-neovim.escape"
+    },
+    "jk": {
+      "command": "vscode-neovim.lua",
+      "args": [
+        [
+          "local code = require('vscode')",
+          "code.action('vscode-neovim.escape')",
+          "code.action('workbench.action.files.save')"
+        ]
+      ]
+    }
+  },
+  "vscode-neovim.highlightGroups.highlights": {
+    "IncSearch": {
+      "borderStyle": "solid",
+      "borderWidth": "1px",
+      "backgroundColor": "theme.editor.findMatchBackground"
+    },
+    "CurSearch": {
+      "borderStyle": "solid",
+      "borderWidth": "1px",
+      "backgroundColor": "theme.editor.findMatchBackground"
+    },
+    "Search": {
+      "borderStyle": "solid",
+      "borderWidth": "1px",
+      "backgroundColor": "theme.editor.findMatchHighlightBackground"
+    },
+    "Substitute": {
+      "borderStyle": "solid",
+      "borderWidth": "1px",
+      "backgroundColor": "theme.editor.foreground",
+      "color": "theme.editor.background"
+    }
+  },
+  "vscode-neovim.neovimClean": true
+}
